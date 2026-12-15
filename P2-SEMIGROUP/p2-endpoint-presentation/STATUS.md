@@ -2,14 +2,13 @@
 
 | Claim | Status |
 |---|---|
-| degree_AB0 | LEAN_VERIFIED |
-| weight_AB0 | LEAN_VERIFIED |
-| degree_E0B0 | LEAN_VERIFIED |
-| weight_E0B0 | LEAN_VERIFIED |
-| Complete fourteen-relation presentation | OPEN |
-| Rewrite termination | OPEN |
+| Degree identities for all 14 endpoint relations | LEAN_VERIFIED |
+| Weight inequalities for all 14 endpoint relations | LEAN_VERIFIED |
+| Rewrite termination on arbitrary monomials | OPEN |
 | Unique normal forms | OPEN |
 | Full kernel / toric ideal equality | OPEN |
 | General-n presentation | CONJECTURAL |
 
-LEAN_VERIFIED applies only to the named declarations in the current module.
+LEAN_VERIFIED applies only to the named declarations in P2EndpointCore.lean
+and DegreeRelations.lean. Each is a concrete check of one relation, not a
+theorem about arbitrary monomials.
