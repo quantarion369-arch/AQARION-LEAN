@@ -1,0 +1,18 @@
+WeightTermination.lean:47:23: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WeightTermination.lean:47:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Aqarion.P2Endpoint.rules_length' does not depend on any axioms
+'Aqarion.P2Endpoint.rules_degree' does not depend on any axioms
+'Aqarion.P2Endpoint.rules_decrease' does not depend on any axioms
+'Aqarion.P2Endpoint.weight_add' depends on axioms: [propext, Quot.sound]
+'Aqarion.P2Endpoint.step_decrease' depends on axioms: [propext, Quot.sound]
+'Aqarion.P2Endpoint.step_wf' depends on axioms: [propext, Quot.sound]
