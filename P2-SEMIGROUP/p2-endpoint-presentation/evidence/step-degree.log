@@ -1,0 +1,6 @@
+StepDegree.lean:10:41: warning: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+'Aqarion.P2Endpoint.degree_add_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.step_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
