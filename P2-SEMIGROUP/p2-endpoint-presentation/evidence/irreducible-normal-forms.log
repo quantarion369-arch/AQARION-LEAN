@@ -1,0 +1,16 @@
+IrreducibleNormalForms.lean:23:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+IrreducibleNormalForms.lean:44:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑a'
+ d := ↑a
+IrreducibleNormalForms.lean:30:8: error: (kernel) unknown constant 'Aqarion.P2Endpoint.irreducible_iff_types'
+'Aqarion.P2Endpoint.irreducible_iff_types' does not depend on any axioms
+'Aqarion.P2Endpoint.irreducible_degree_unique' depends on axioms: [irreducible_degree_unique]
