@@ -1,0 +1,2 @@
+'Aqarion.P2Endpoint.normal_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irred_types' depends on axioms: [propext, Classical.choice, Quot.sound]
