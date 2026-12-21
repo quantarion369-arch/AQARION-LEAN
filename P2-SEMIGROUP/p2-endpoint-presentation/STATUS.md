@@ -6,6 +6,7 @@
 | Weight inequalities for all 14 endpoint relations | LEAN_VERIFIED |
 | Rewrite termination on arbitrary monomials (15 rules incl. derived) | LEAN_VERIFIED |
 | Degree preservation under contextual rewriting | LEAN_VERIFIED |
+| Irreducible iff no rule applies (irred_iff) | LEAN_VERIFIED |
 | Unique normal forms | OPEN |
 | Full kernel / toric ideal equality | OPEN |
 | General-n presentation | CONJECTURAL |
