@@ -7,6 +7,7 @@
 | Rewrite termination on arbitrary monomials (15 rules incl. derived) | LEAN_VERIFIED |
 | Degree preservation under contextual rewriting | LEAN_VERIFIED |
 | Irreducible iff no rule applies (irred_iff) | LEAN_VERIFIED |
+| Irreducible implies 15 explicit normal conditions (irred_normal) | LEAN_VERIFIED |
 | Unique normal forms | OPEN |
 | Full kernel / toric ideal equality | OPEN |
 | General-n presentation | CONJECTURAL |
