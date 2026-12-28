@@ -9,6 +9,7 @@
 | Irreducible iff no rule applies (irred_iff) | LEAN_VERIFIED |
 | Irreducible implies 15 explicit normal conditions (irred_normal) | LEAN_VERIFIED |
 | Irreducible is Type I or Type II (irred_types) | LEAN_VERIFIED |
+| Irreducibles of equal degree are equal (irreducible_degree_unique) | LEAN_VERIFIED |
 | Unique normal forms | OPEN |
 | Full kernel / toric ideal equality | OPEN |
 | General-n presentation | CONJECTURAL |
