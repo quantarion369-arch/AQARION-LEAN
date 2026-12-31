@@ -1,0 +1,69 @@
+'Aqarion.P2Endpoint.degree_AB0' does not depend on any axioms
+'Aqarion.P2Endpoint.weight_AB0' does not depend on any axioms
+'Aqarion.P2Endpoint.degree_E0B0' does not depend on any axioms
+'Aqarion.P2Endpoint.weight_E0B0' does not depend on any axioms
+WeightTermination.lean:47:23: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WeightTermination.lean:47:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Aqarion.P2Endpoint.rules_length' does not depend on any axioms
+'Aqarion.P2Endpoint.rules_degree' does not depend on any axioms
+'Aqarion.P2Endpoint.rules_decrease' does not depend on any axioms
+'Aqarion.P2Endpoint.weight_add' depends on axioms: [propext, Quot.sound]
+'Aqarion.P2Endpoint.step_decrease' depends on axioms: [propext, Quot.sound]
+'Aqarion.P2Endpoint.step_wf' depends on axioms: [propext, Quot.sound]
+StepDegree.lean:10:41: warning: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+'Aqarion.P2Endpoint.degree_add_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.step_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.contains_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.contains_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irred_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irred_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.normal_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irred_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.types_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irreducible_degree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.reach_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.exists_irred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.common_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.reach_eqv' does not depend on any axioms
+'Aqarion.P2Endpoint.eqv_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degree_eqv_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degree_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeAdd_zero_left' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeAdd_zero_right' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeAdd_assoc' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Aqarion.P2Endpoint.quotientAdd : Quotient rewriteSetoid → Quotient rewriteSetoid → Quotient rewriteSetoid :=
+Quotient.lift₂ (fun x y => Quotient.mk rewriteSetoid (add x y)) quotientAdd._proof_1
+'Aqarion.P2Endpoint.degree_add_respects_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.add_respects_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.quotientAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.add_zero_right' does not depend on any axioms
+'Aqarion.P2Endpoint.add_zero_left' depends on axioms: [propext]
+'Aqarion.P2Endpoint.add_assoc' depends on axioms: [propext]
+'Aqarion.P2Endpoint.quotientAdd_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.quotientAdd_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.quotientAdd_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageZero' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeImageAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_additive_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
