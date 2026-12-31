@@ -1,0 +1,2 @@
+'Aqarion.P2Endpoint.degreeQuotientMap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeQuotientMap_add' depends on axioms: [propext, Classical.choice, Quot.sound]

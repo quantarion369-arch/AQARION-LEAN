@@ -1,0 +1,5 @@
+'Aqarion.P2Endpoint.degreeImageZero' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeImageAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degreeImageAdd_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+AQARION_P2_DEGREE_EQV_001
+MODE=FORMAL_LEAN_COMPILATION
+Lean (version 4.35.0-rc4, aarch64-unknown-linux-gnu, commit c29b6dda4f7c20e3eeaa717c4e565663c5cfa364, Release)
+
+=== AXIOM AND COMPILATION REPORT ===
+'Aqarion.P2Endpoint.reach_eqv' does not depend on any axioms
+'Aqarion.P2Endpoint.eqv_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.degree_eqv_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

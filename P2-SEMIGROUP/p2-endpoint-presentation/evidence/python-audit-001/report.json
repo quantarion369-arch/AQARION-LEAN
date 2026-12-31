@@ -1,0 +1,53 @@
+{
+  "coordinate_order": [
+    "a",
+    "e0",
+    "e1",
+    "e2",
+    "e3",
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "c"
+  ],
+  "degree_class_count": 1416,
+  "degree_fiber_violations": 0,
+  "experiment": "AQ-P2-PY-001",
+  "max_normal_forms_per_degree": 1,
+  "max_normal_forms_per_state": 1,
+  "max_weight": 12,
+  "method": "exact integer exhaustive bounded enumeration",
+  "project": "AQARION",
+  "rule_count": 15,
+  "rule_degree_failures": [],
+  "rule_weight_failures": [],
+  "scope_warning": "Finite bounded evidence only; not a replacement for the universal Lean proof.",
+  "source_sha256": {
+    "Irreducible.lean": "be3b7083ddd237fe4b17f7f2300ae7fc04d40a28d729500786c747cc641d3a9a",
+    "NormalFormExists.lean": "b1c866bee4ea39be88dc24fe7a11ae641e84fa67a6dfa9dd64f95e7e66b647ff",
+    "NormalUnique.lean": "3efa5751477584790257061f075bbab56feb5e2e5e680d7995da37b5eedcf866",
+    "P2EndpointCore.lean": "15b1b441a3f07a65ecc3e92606db901d62389e10b62e9b94079301a42e121e9b",
+    "WeightTermination.lean": "1aac670d9f3efeddd86253f4754935ec26f2f98f2e634859095e26ecba1ca2f6"
+  },
+  "state_count": 2064,
+  "states_with_multiple_normal_forms": 0,
+  "status": "PASS",
+  "terminal_degree_violations": 0,
+  "terminal_state_count": 1416,
+  "transition_count": 780,
+  "transition_degree_failures": 0,
+  "transition_weight_failures": 0,
+  "weight_coefficients": [
+    4,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    1
+  ]
+}

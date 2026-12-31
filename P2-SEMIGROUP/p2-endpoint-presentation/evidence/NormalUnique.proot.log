@@ -1,0 +1,2 @@
+'Aqarion.P2Endpoint.types_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.irreducible_degree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

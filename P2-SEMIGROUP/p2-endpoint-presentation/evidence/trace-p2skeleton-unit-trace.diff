@@ -1,0 +1,12 @@
+Source clone: aq_trace_BJIEILUi/L
+Source head: 1f5f98be8ac0b058aa0419e5d66044a686933452
+Governance: preserved diff only; not applied to primary P2Skeleton.lean.
+
+diff --git a/P2-SEMIGROUP/p2-mathlib/P2Skeleton.lean b/P2-SEMIGROUP/p2-mathlib/P2Skeleton.lean
+index 7c73758..eedb8a4 100644
+--- a/P2-SEMIGROUP/p2-mathlib/P2Skeleton.lean
++++ b/P2-SEMIGROUP/p2-mathlib/P2Skeleton.lean
+@@ -1,2 +1 @@
+--- Reserved for statement-only drafts (sorry allowed; built by workflow p2-skeleton).
+--- Move a file into P2Mathlib once it is proved; the release job forbids sorry.
++import P2Skeleton.UnitTrace

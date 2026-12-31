@@ -1,0 +1,4 @@
+NormalFormExists.lean:25:20: error(lean.unknownIdentifier): Unknown constant `Nat.strong_induction_on`
+'Aqarion.P2Endpoint.reach_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.exists_irred' depends on axioms: [sorryAx]
+'Aqarion.P2Endpoint.common_normal_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

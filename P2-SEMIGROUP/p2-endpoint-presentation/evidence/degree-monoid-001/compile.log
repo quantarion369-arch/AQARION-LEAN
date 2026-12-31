@@ -1,0 +1,15 @@
+AQARION_P2_DEGREE_MONOID_001
+MODE=FORMAL_LEAN_COMPILATION
+Lean (version 4.35.0-rc4, aarch64-unknown-linux-gnu, commit c29b6dda4f7c20e3eeaa717c4e565663c5cfa364, Release)
+
+=== SOURCE HASHES ===
+81dc8d61093b697574bfc99db33b70074dd7f4a1a17b0e639df5430099e856d6  DegreeAdd.lean
+7bbc9e8c6c147e48b143d989d368112316c5d33a7540517d57fdf9d1489c222a  DegreeMonoid.lean
+
+=== BUILD DEPENDENCY ===
+'Aqarion.P2Endpoint.degree_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== BUILD MONOID LAWS ===
+'Aqarion.P2Endpoint.degreeAdd_zero_left' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeAdd_zero_right' depends on axioms: [propext]
+'Aqarion.P2Endpoint.degreeAdd_assoc' depends on axioms: [propext]

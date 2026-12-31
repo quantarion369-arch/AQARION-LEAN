@@ -1,0 +1,1 @@
+'Aqarion.P2Endpoint.degreeQuotientMap_additive_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]

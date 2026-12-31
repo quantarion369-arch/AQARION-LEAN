@@ -1,0 +1,6 @@
+'Aqarion.P2Endpoint.add_zero_right' does not depend on any axioms
+'Aqarion.P2Endpoint.add_zero_left' depends on axioms: [propext]
+'Aqarion.P2Endpoint.add_assoc' depends on axioms: [propext]
+'Aqarion.P2Endpoint.quotientAdd_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.quotientAdd_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aqarion.P2Endpoint.quotientAdd_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]

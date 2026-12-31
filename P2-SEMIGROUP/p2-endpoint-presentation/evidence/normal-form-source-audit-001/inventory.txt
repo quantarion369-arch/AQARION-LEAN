@@ -1,0 +1,280 @@
+
+========================================================================
+FILE: P2EndpointCore.lean
+LINES: 70
+SHA256: 15b1b441a3f07a65ecc3e92606db901d62389e10b62e9b94079301a42e121e9b
+IMPORTS:
+  L1: import Lean
+DECLARATIONS:
+  L6: structure Exp
+  L19: def add
+  L25: def A
+  L26: def E0
+  L27: def E1
+  L28: def E2
+  L29: def E3
+  L30: def B0
+  L31: def B1
+  L32: def B2
+  L33: def B3
+  L34: def C
+  L36: def degree
+  L45: def weight
+  L49: theorem degree_AB0
+  L53: theorem weight_AB0
+  L57: theorem degree_E0B0
+  L61: theorem weight_E0B0
+FIRST 12 LINES:
+  0001: import Lean
+  0002: set_option autoImplicit false
+  0003: 
+  0004: namespace Aqarion.P2Endpoint
+  0005: 
+  0006: structure Exp where
+  0007:   a : Nat
+  0008:   e0 : Nat
+  0009:   e1 : Nat
+  0010:   e2 : Nat
+  0011:   e3 : Nat
+  0012:   b0 : Nat
+
+========================================================================
+FILE: WeightTermination.lean
+LINES: 56
+SHA256: 1aac670d9f3efeddd86253f4754935ec26f2f98f2e634859095e26ecba1ca2f6
+IMPORTS:
+  L1: import P2EndpointCore
+DECLARATIONS:
+  L7: def rules
+  L25: theorem rules_length
+  L27: theorem rules_degree
+  L29: theorem rules_decrease
+  L31: theorem weight_add
+  L36: def Step
+  L39: theorem step_decrease
+  L46: theorem step_wf
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: 
+  0003: set_option autoImplicit false
+  0004: 
+  0005: namespace Aqarion.P2Endpoint
+  0006: 
+  0007: def rules : List (Exp × Exp) := [
+  0008:   (add A B0, add (add E1 E2) E3),
+  0009:   (add A B1, add (add E0 E2) E3),
+  0010:   (add A B2, add (add E0 E1) E3),
+  0011:   (add A B3, add (add E0 E1) E2),
+  0012:   (add E0 B0, add A C),
+
+========================================================================
+FILE: StepDegree.lean
+LINES: 20
+SHA256: 12d71114dc3b7edbcb4b1d0c837e414e74d5e24cce2923609f8f8831286296e7
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+DECLARATIONS:
+  L8: theorem degree_add_congr
+  L13: theorem step_degree
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: 
+  0004: set_option autoImplicit false
+  0005: 
+  0006: namespace Aqarion.P2Endpoint
+  0007: 
+  0008: theorem degree_add_congr (m x y : Exp) (h : degree x = degree y) :
+  0009:     degree (add m x) = degree (add m y) := by
+  0010:   simp only [degree, add, Prod.mk.injEq, Int.ofNat_eq_coe] at h ⊢
+  0011:   omega
+  0012: 
+
+========================================================================
+FILE: Irreducible.lean
+LINES: 53
+SHA256: be3b7083ddd237fe4b17f7f2300ae7fc04d40a28d729500786c747cc641d3a9a
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+DECLARATIONS:
+  L8: def sub
+  L12: def Contains
+  L16: theorem contains_decomp
+  L23: theorem step_of_contains
+  L28: theorem contains_of_step
+  L38: def Irred
+  L40: theorem irred_iff
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: 
+  0004: set_option autoImplicit false
+  0005: 
+  0006: namespace Aqarion.P2Endpoint
+  0007: 
+  0008: def sub (x y : Exp) : Exp :=
+  0009:   ⟨x.a - y.a, x.e0 - y.e0, x.e1 - y.e1, x.e2 - y.e2, x.e3 - y.e3,
+  0010:    x.b0 - y.b0, x.b1 - y.b1, x.b2 - y.b2, x.b3 - y.b3, x.c - y.c⟩
+  0011: 
+  0012: def Contains (x l : Exp) : Prop :=
+
+========================================================================
+FILE: IrreducibleNormal.lean
+LINES: 58
+SHA256: a1eaf41e76a46fe5a4226cdd47f0d7723686f9bb6c37df3c1aab639feeb2ae02
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+  L3: import Irreducible
+DECLARATIONS:
+  L9: theorem nc
+  L12: def Normal
+  L22: theorem irred_normal
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: import Irreducible
+  0004: 
+  0005: set_option autoImplicit false
+  0006: 
+  0007: namespace Aqarion.P2Endpoint
+  0008: 
+  0009: theorem nc {x : Exp} {p : Exp × Exp} (h : Irred x) (hp : p ∈ rules) :
+  0010:     ¬ Contains x p.1 := (irred_iff x).1 h p hp
+  0011: 
+  0012: def Normal (x : Exp) : Prop :=
+
+========================================================================
+FILE: NormalCases.lean
+LINES: 39
+SHA256: 6222c054e3afadf38bd944a8b037f8b75ded286c3a4c5d28924b3f03c345ef2e
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+  L3: import Irreducible
+  L4: import IrreducibleNormal
+DECLARATIONS:
+  L10: def TypeI
+  L13: def TypeII
+  L19: theorem normal_types
+  L33: theorem irred_types
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: import Irreducible
+  0004: import IrreducibleNormal
+  0005: 
+  0006: set_option autoImplicit false
+  0007: 
+  0008: namespace Aqarion.P2Endpoint
+  0009: 
+  0010: def TypeI (x : Exp) : Prop :=
+  0011:   x.b0 = 0 ∧ x.b1 = 0 ∧ x.b2 = 0 ∧ x.b3 = 0 ∧ (x.c = 0 ∨ x.a ≤ 1)
+  0012: 
+
+========================================================================
+FILE: NormalUnique.lean
+LINES: 35
+SHA256: 3efa5751477584790257061f075bbab56feb5e2e5e680d7995da37b5eedcf866
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+  L3: import Irreducible
+  L4: import IrreducibleNormal
+  L5: import NormalCases
+DECLARATIONS:
+  L11: theorem types_unique
+  L28: theorem irreducible_degree_unique
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: import Irreducible
+  0004: import IrreducibleNormal
+  0005: import NormalCases
+  0006: 
+  0007: set_option autoImplicit false
+  0008: 
+  0009: namespace Aqarion.P2Endpoint
+  0010: 
+  0011: theorem types_unique {x y : Exp}
+  0012:     (hx : TypeI x ∨ TypeII x) (hy : TypeI y ∨ TypeII y)
+
+========================================================================
+FILE: NormalFormExists.lean
+LINES: 54
+SHA256: b1c866bee4ea39be88dc24fe7a11ae641e84fa67a6dfa9dd64f95e7e66b647ff
+IMPORTS:
+  L1: import P2EndpointCore
+  L2: import WeightTermination
+  L3: import StepDegree
+  L4: import Irreducible
+  L5: import IrreducibleNormal
+  L6: import NormalCases
+  L7: import NormalUnique
+DECLARATIONS:
+  L13: inductive Reach
+  L17: theorem reach_degree
+  L22: theorem exists_irred
+  L40: theorem common_normal_form
+FIRST 12 LINES:
+  0001: import P2EndpointCore
+  0002: import WeightTermination
+  0003: import StepDegree
+  0004: import Irreducible
+  0005: import IrreducibleNormal
+  0006: import NormalCases
+  0007: import NormalUnique
+  0008: 
+  0009: set_option autoImplicit false
+  0010: 
+  0011: namespace Aqarion.P2Endpoint
+  0012: 
+
+========================================================================
+FILE: ReachConfluent.lean
+LINES: 17
+SHA256: 5c90fd22b066a912d65ef0284ac24b11d2e5e05a6fb23f53283cd21b0569de94
+IMPORTS:
+  L1: import NormalFormExists
+DECLARATIONS:
+  L5: theorem reach_confluent
+FIRST 12 LINES:
+  0001: import NormalFormExists
+  0002: 
+  0003: namespace Aqarion.P2Endpoint
+  0004: 
+  0005: theorem reach_confluent
+  0006:     {x y z : Exp}
+  0007:     (hxy : Reach x y)
+  0008:     (hxz : Reach x z) :
+  0009:     ∃ w, Reach y w ∧ Reach z w := by
+  0010:   have hd : degree y = degree z :=
+  0011:     (reach_degree hxy).symm.trans (reach_degree hxz)
+  0012:   obtain ⟨w, hyw, hzw, _⟩ := common_normal_form hd
+
+========================================================================
+FILE: DegreeEqv.lean
+LINES: 55
+SHA256: d5a5ac4749957a1f3d87e172ea45c68f6895ca305fa7b3802d1f995702dfdbb9
+IMPORTS:
+  L1: import NormalFormExists
+DECLARATIONS:
+  L8: inductive RewriteEqv
+  L17: theorem reach_eqv
+  L26: theorem eqv_degree
+  L41: theorem degree_eqv_iff
+FIRST 12 LINES:
+  0001: import NormalFormExists
+  0002: 
+  0003: set_option autoImplicit false
+  0004: 
+  0005: namespace Aqarion.P2Endpoint
+  0006: 
+  0007: /-- Symmetric equivalence generated by contextual rewrite steps. -/
+  0008: inductive RewriteEqv : Exp → Exp → Prop
+  0009:   | rel {x y : Exp} : Step x y → RewriteEqv x y
+  0010:   | refl (x : Exp) : RewriteEqv x x
+  0011:   | symm {x y : Exp} :
+  0012:       RewriteEqv x y → RewriteEqv y x
